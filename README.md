@@ -29,5 +29,7 @@ The website features thoughtfully designed jewellery collections, product detail
 At ÉLORA, jewellery is more than an accessory. It is a reflection of personality, a memory of special moments, and a story worth wearing.
 
 ## ScreenShots
-![Screen shot](jewellery-website.jpeg)
-![Screenshot](jewellery-website-2.jpeg)
+![Screen shot](elora-image-1.jpeg)
+![Screen shot](elora-image-2.jpeg)
+![Screen shot](elora-image-4.jpeg)
+![Screen shot](elora-image-5.jpeg)
